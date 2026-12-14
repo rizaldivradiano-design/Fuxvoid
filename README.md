@@ -1,66 +1,71 @@
 <div align="center">
 
-# 🔥 FUXVOID OS 🔥
+<img src="https://i.pinimg.com/originals/c6/df/9c/c6df9cc5056e5973f03c9a45b337c472.gif" width="100%">
 
-<img src="https://i.pinimg.com/originals/c6/df/9c/c6df9cc5056e5973f03c9a45b337c472.gif" width="600" alt="FuxVoid Boot">
+# 🔥 FUXVOID OS - SERVER EDITION 🔥
+### BUKAN BUAT MAIN GAME. BUKAN BUAT NONTON. INI BUAT SERVER.
 
-### OS Linux Paling Enteng Buat Mini PC
-**Cuma 38 MB Download | 512 MB Setelah Install**
+<img src="https://img.shields.io/badge/FOR-SERVER_ONLY-red?style=for-the-badge">
+<img src="https://img.shields.io/badge/FREE-100%25_GRATIS-brightgreen?style=for-the-badge">
+<img src="https://img.shields.io/badge/LICENSE-MIT-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/ARCH-x86_64_ONLY-black?style=for-the-badge">
 
-<br>
+<br><br>
 
 <a href="https://github.com/rizaldivradiano-design/Fuxvoid/releases/download/untagged-fdf16c8b86d8d85551b2/Fuxvoid-OS.zip">
-  <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_FUXVOID_OS-blue?style=for-the-badge" alt="Download">
-</a>
-<br>
-<a href="https://github.com/rizaldivradiano-design/Fuxvoid/releases">
-  <img src="https://img.shields.io/badge/ARCH-x86_64_ONLY-green?style=for-the-badge" alt="Arch">
+  <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_SERVER_EDITION-38MB-ff0000?style=for-the-badge">
 </a>
 
 </div>
 
 ---
 
-<div align="center">
+## ⚡ KENAPA BUAT SERVER?
 
-## 📥 CARA INSTALL
+- **38 MB DOANG** - Server kok berat-berat? Malu!
+- **NO GUI, NO BLOAT** - Full Terminal, semua resource buat server lu
+- **HEADLESS READY** - Jalan 24/7 tanpa monitor, tanpa drama
+- **BOAT CEPAT, IDUP TERUS** - Mini PC kentang jadi server ngacir
+- **COCOK BUAT:** Web Server, File Server, Minecraft Server, Bot Server, Homelab, NAS, VPS Rumahan
 
-</div>
+---
 
-**1.** Download **[Fuxvoid-OS.zip (38 MB)](https://github.com/rizaldivradiano-design/Fuxvoid/releases/download/untagged-fdf16c8b86d8d85551b2/Fuxvoid-OS.zip)** <br>
-**2.** **UNZIP DULU!** Pake **ZArchiver** (HP) / **File Manager** (Laptop) <br>
-**3.** Hasilnya jadi `Fuxvoid-OS.img` (512 MB) <br>
-**4.** Flash pake **Balena Etcher / Rufus** ke Flashdisk <br>
-**5.** Boot di Mini PC
+## 📥 CARA PASANG DI SERVER
+
+**1. DOWNLOAD**
+Download **[Fuxvoid-OS.zip (38 MB)](https://github.com/rizaldivradiano-design/Fuxvoid/releases/download/untagged-fdf16c8b86d8d85551b2/Fuxvoid-OS.zip)**
+
+**2. UNZIP DULU! WAJIB!**
+- HP: **ZArchiver**
+- Laptop: **File Manager / 7-Zip**
+- Hasilnya: `Fuxvoid-OS.img` (512 MB)
+
+**3. FLASH**
+Flash `Fuxvoid-OS.img` ke Flashdisk / SSD pake **Balena Etcher / Rufus**
+
+**4. BOOT & JADIIN SERVER**
+Colok ke Mini PC Server lu, nyalain, SSH, kelar. Server lu udah idup.
 
 ---
 
 <div style="background-color: #ff0000; padding: 20px; border-radius: 10px; color: white;">
 
-## ⛔ DANGER - BACA DULU SEBELUM FLASH!
+## ⛔ DANGER - KHUSUS SERVER x86!
 
 ### ❌ JANGAN FLASH DI STB BOX!
-STB (ZTE / HG680P / Indihome) itu arsitekturnya **ARM**. Kalo dipaksa flash FuxVoid, STB lu bisa **BRICK / MATI TOTAL!**
+STB itu **ARM**. FuxVoid Server itu **x86_64**. Dipaksa = **BRICK / MATI TOTAL!**
 
-### ✅ HANYA UNTUK x86 / x86_64!
-Khusus **Mini PC, Laptop, PC** prosesor **Intel / AMD** aja.
-**BUKAN ARM, BUKAN HP, BUKAN STB!**
+### ✅ HANYA UNTUK SERVER x86_64!
+Khusus **Mini PC Server / PC Server / Homelab Intel / AMD**.
+**BUKAN ARM, BUKAN HP, BUKAN STB, BUKAN BUAT DESKTOP HARIAN!**
 
-### ⚠️ HARUS DI-UNZIP DULU!
-File yang lu download masih `.zip` (38 MB). Wajib di-extract dulu sampe jadi `.img` (512 MB). Kalo `.zip` langsung di-flash = **GAGAL BOOT!**
+### ⚠️ JANGAN FLASH FILE .ZIP NYA!
+Harus di-unzip dulu sampe jadi `.img` (512 MB). Kalo `.zip` langsung di-flash = **GAGAL BOOT!**
 
 </div>
 
 ---
 
-<div align="center">
+## 📜 LICENSE - MIT / FREE FOREVER
 
-### 🎬 PREVIEW BOOT
-
-<img src="https://i.pinimg.com/originals/c6/df/9c/c6df9cc5056e5973f03c9a45b337c472.gif" width="600">
-
-<br><br>
-
-**Made with ❤️ by RDev**
-
-</div>
+Bebas pake buat server lu, bebas modif, bebas jual jasa server pake FuxVoid. Gratis selamanya.
