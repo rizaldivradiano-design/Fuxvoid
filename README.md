@@ -79,6 +79,32 @@
 
 <br>
 
+## 🔑 Login Server
+
+**Langkah 5:** Setelah halaman terminal terbuka di `http://{IP Mini PC}:7681`, masuk dengan akun root:
+
+| Keterangan | Isi |
+|---|---|
+| **Username** | `root` |
+| **Password** | `root` |
+
+1. Ketik `root` pada kolom login, lalu tekan **Enter**.
+2. Ketik password root, lalu tekan **Enter**. Password tidak tampil saat diketik, itu normal.
+3. Kalau berhasil, tampilan berubah menjadi `root@...#`.
+
+<div style="background-color:#fff3cd; border:2px solid #ffc107; border-radius:8px; padding:16px; color:#000000;">
+
+<h3>🔒 KEAMANAN</h3>
+<ul>
+<li>Segera ganti password setelah login pertama dengan perintah <code>passwd</code>.</li>
+<li>Jangan buka port <code>7681</code> ke internet (jangan port forward). Akses hanya dari jaringan lokal.</li>
+<li>Jangan bagikan password root kepada siapa pun.</li>
+</ul>
+
+</div>
+
+<br>
+
 ---
 
 <div align="center">
